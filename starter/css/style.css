@@ -54,6 +54,7 @@ h3 {
   color: #1f5f8b;
 }
 
+/* Shop Tools */
 .shop-tools {
   display: flex;
   flex-wrap: wrap;
@@ -61,12 +62,14 @@ h3 {
   gap: 16px;
 }
 
+/* Search Form */
 .search-form {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
+/* Cart Link */
 .cart-link {
   padding: 8px 16px;
   border-radius: 20px;
